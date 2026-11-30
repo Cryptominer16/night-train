@@ -1,0 +1,175 @@
+{
+  "physics": {
+    "fixedDt": 0.0166667,
+    "speedToKmh": 0.65,
+    "carSpacing": 44,
+    "baseMaxLatAccel": 95,
+    "warningLatRatio": 0.72,
+    "derailFine": 150,
+    "derailRecoverySec": 1.8,
+    "coastingDrag": 14,
+    "reverseMaxRatio": 0.4,
+    "stopSpeedThreshold": 3.5
+  },
+  "passengers": {
+    "baseFare": 40,
+    "minMoodPayoutRatio": 0.25,
+    "platformMoodDecayPerSec": 0.75,
+    "onboardMoodDecayPerSec": 1.1,
+    "idleOutsideStationDecayPerSec": 2.8,
+    "curveWarningDecayPerSec": 4.5,
+    "stationStopMoodBonus": 6,
+    "boardStaggerSec": 0.22,
+    "alightStaggerSec": 0.18,
+    "spawnIntervalBaseSec": 5.5
+  },
+  "camera": {
+    "minZoom": 0.12,
+    "maxZoom": 1.4,
+    "detailZoomThreshold": 0.55,
+    "overviewZoomThreshold": 0.30,
+    "speedZoomLowKmh": 20,
+    "speedZoomHighKmh": 200,
+    "speedZoomNear": 1.0,
+    "speedZoomFar": 0.56,
+    "lookaheadFactor": 0.45,
+    "switchLookaheadDist": 1100,
+    "overviewRouteDist": 2200
+  },
+  "trains": [
+    {
+      "id": "local_commuter",
+      "nameEn": "Local Commuter",
+      "nameDe": "Nahverkehrszug",
+      "price": 0,
+      "maxSpeed": 140,
+      "acceleration": 62,
+      "brakePower": 145,
+      "carCount": 3,
+      "seatsPerCar": 2,
+      "curveGrip": 1.15
+    },
+    {
+      "id": "regional_express",
+      "nameEn": "Regional Express",
+      "nameDe": "Regionalexpress",
+      "price": 600,
+      "maxSpeed": 192,
+      "acceleration": 76,
+      "brakePower": 165,
+      "carCount": 4,
+      "seatsPerCar": 2,
+      "curveGrip": 1.05
+    },
+    {
+      "id": "night_metro",
+      "nameEn": "Night Metro",
+      "nameDe": "Nachtbahn",
+      "price": 1500,
+      "maxSpeed": 230,
+      "acceleration": 92,
+      "brakePower": 185,
+      "carCount": 5,
+      "seatsPerCar": 3,
+      "curveGrip": 1.0
+    },
+    {
+      "id": "intercity",
+      "nameEn": "InterCity",
+      "nameDe": "InterCity",
+      "price": 3200,
+      "maxSpeed": 292,
+      "acceleration": 105,
+      "brakePower": 195,
+      "carCount": 6,
+      "seatsPerCar": 3,
+      "curveGrip": 0.92
+    },
+    {
+      "id": "bullet_night_express",
+      "nameEn": "Bullet Night Express",
+      "nameDe": "Nacht-ICE",
+      "price": 6000,
+      "maxSpeed": 370,
+      "acceleration": 130,
+      "brakePower": 225,
+      "carCount": 8,
+      "seatsPerCar": 3,
+      "curveGrip": 0.85
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "nameEn": "Level 1 — Outer Loop",
+      "nameDe": "Level 1 — Außenring",
+      "timeLimitSec": 180,
+      "targetMoney": 320,
+      "activeRegionIds": [1],
+      "spawnMultiplier": 1.0
+    },
+    {
+      "id": 2,
+      "nameEn": "Level 2 — Central Junction",
+      "nameDe": "Level 2 — Knotenpunkt",
+      "timeLimitSec": 210,
+      "targetMoney": 520,
+      "activeRegionIds": [1, 2],
+      "spawnMultiplier": 1.15
+    },
+    {
+      "id": 3,
+      "nameEn": "Level 3 — Overpass Crossing",
+      "nameDe": "Level 3 — Überführung",
+      "timeLimitSec": 240,
+      "targetMoney": 780,
+      "activeRegionIds": [1, 2, 3],
+      "spawnMultiplier": 1.25
+    },
+    {
+      "id": 4,
+      "nameEn": "Level 4 — Twin Curves",
+      "nameDe": "Level 4 — Doppelkurve",
+      "timeLimitSec": 260,
+      "targetMoney": 1100,
+      "activeRegionIds": [1, 2, 3, 4],
+      "spawnMultiplier": 1.35
+    },
+    {
+      "id": 5,
+      "nameEn": "Level 5 — Express Corridor",
+      "nameDe": "Level 5 — Schnellstrecke",
+      "timeLimitSec": 280,
+      "targetMoney": 1500,
+      "activeRegionIds": [1, 2, 3, 4, 5],
+      "spawnMultiplier": 1.45
+    },
+    {
+      "id": 6,
+      "nameEn": "Level 6 — South Terminal",
+      "nameDe": "Level 6 — Südbahnhof",
+      "timeLimitSec": 300,
+      "targetMoney": 2000,
+      "activeRegionIds": [1, 2, 3, 4, 5, 6],
+      "spawnMultiplier": 1.55
+    },
+    {
+      "id": 7,
+      "nameEn": "Level 7 — High-Speed Ring",
+      "nameDe": "Level 7 — Hochgeschwindigkeitsring",
+      "timeLimitSec": 330,
+      "targetMoney": 2600,
+      "activeRegionIds": [1, 2, 3, 4, 5, 6, 7],
+      "spawnMultiplier": 1.65
+    },
+    {
+      "id": 8,
+      "nameEn": "Level 8 — Night Network",
+      "nameDe": "Level 8 — Nachtnetz",
+      "timeLimitSec": 360,
+      "targetMoney": 3400,
+      "activeRegionIds": [1, 2, 3, 4, 5, 6, 7, 8],
+      "spawnMultiplier": 1.8
+    }
+  ]
+}

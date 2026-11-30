@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon.png" type="image/png" />
+    <title>Night Train</title>
+    <style>
+      html, body, #app, #game { height: 100%; margin: 0; width: 100%; }
+      html, body { background: #000; overflow: hidden; }
+      #game { display: block; touch-action: none; }
+      #app { inset: 0; position: fixed; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" data-night-train-canvas aria-label="Night Train game canvas"></canvas>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

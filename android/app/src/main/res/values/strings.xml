@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Night Train</string>
+    <string name="title_activity_main">Night Train</string>
+    <string name="package_name">com.local.nighttrain</string>
+    <string name="custom_url_scheme">com.local.nighttrain</string>
+</resources>

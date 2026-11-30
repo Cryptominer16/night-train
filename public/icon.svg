@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Night Train locomotive</title>
+  <rect width="512" height="512" fill="#000000"/>
+  <!-- Self-authored, flat side-view steam locomotive silhouette. -->
+  <g fill="#808080">
+    <path d="M62 360 L91 319 L91 221 L116 199 L116 160 L155 160 L155 190 L190 190 L190 155 L255 155 L255 118 L429 118 L429 154 L452 154 L452 362 Z"/>
+    <rect x="137" y="204" width="204" height="137"/>
+    <rect x="314" y="155" width="103" height="186"/>
+    <rect x="302" y="101" width="133" height="34"/>
+    <path d="M81 361 L55 405 L458 405 L458 361 Z"/>
+    <circle cx="143" cy="389" r="58"/>
+    <circle cx="270" cy="389" r="58"/>
+    <circle cx="397" cy="389" r="58"/>
+  </g>
+  <g fill="#000000">
+    <circle cx="143" cy="389" r="28"/>
+    <circle cx="270" cy="389" r="28"/>
+    <circle cx="397" cy="389" r="28"/>
+    <rect x="337" y="180" width="54" height="71"/>
+  </g>
+</svg>
